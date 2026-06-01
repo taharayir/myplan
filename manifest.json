@@ -1,0 +1,26 @@
+{
+  "name": "پلن من ۴۰ روز",
+  "short_name": "پلن من",
+  "description": "برنامه‌ریزی ۴۰ روزه من",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#04040a",
+  "theme_color": "#04040a",
+  "orientation": "portrait",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
